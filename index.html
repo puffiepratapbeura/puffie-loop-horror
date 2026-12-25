@@ -24,24 +24,34 @@
           <div id="bar"><span></span></div>
           <div id="loadtext">Loading</div>
         </div>
-        <div id="menu-items" class="hidden">
-          <button id="start" class="item">Enter</button>
+        <nav id="menu-items">
+          <button id="start" class="item" disabled>Start</button>
           <div class="item row" id="quality">
-            <span>Quality</span>
+            <span>Graphics</span>
             <div class="seg">
               <button data-q="low">Low</button>
-              <button data-q="med" class="on">Medium</button>
+              <button data-q="medium" class="on">Medium</button>
               <button data-q="high">High</button>
             </div>
           </div>
           <a id="credits-link" class="item">Credits</a>
+        </nav>
+        <div class="tip">
+          WASD move · mouse look · Shift run · E interact · F flashlight<br />
+          Headphones recommended. Best on a PC. Silent corridors after midnight.
         </div>
-        <div class="tip">Headphones recommended. Best on a PC. Silent corridors after midnight.</div>
       </div>
     </div>
-    <div id="pause" class="hidden">Paused: click to continue</div>
+    <div id="pause" class="hidden"><span>Paused: click to continue</span></div>
     <div id="credits" class="hidden"></div>
-    <div id="rotate" class="hidden">Turn your device sideways</div>
+    <div id="examine" class="hidden">
+      <div id="examine-card">
+        <div id="examine-title"></div>
+        <div id="examine-body"></div>
+        <button id="examine-close">Close</button>
+      </div>
+    </div>
+    <div id="rotate" class="hidden"><span>Turn your device sideways</span></div>
     <div aria-label="Puffie India Edition" style="position:fixed;right:12px;bottom:12px;z-index:9999;pointer-events:none;background:rgba(10,8,8,.82);color:#f5e9e2;border:1px solid rgba(248,113,113,.65);border-radius:999px;padding:7px 12px;font:700 12px system-ui,sans-serif">🇮🇳 Puffie India Edition</div>
     <script type="module" src="/src/main.ts"></script>
   </body>
