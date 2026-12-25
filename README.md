@@ -1,59 +1,48 @@
-<div align="center">
+# 🕯️ PUFFIE LOOP HORROR: INDIA EDITION 🕯️
 
-# LOOP
+## 🚀 THE PUFFIE ADVANTAGE: PHOTOREAL FEAR, STRAIGHT FROM YOUR PC BROWSER
 
-First-person horror game for the browser.
+**No install. No mercy. Just a corridor that knows your name, a loop that refuses to let go, and the sinking feeling that the room behind you has changed again.**
 
-**English** · [Tiếng Việt](README.vi.md) · [日本語](README.ja.md)
+### ⚡ WHY PLAY THE PUFFIE EDITION?
 
-[![CI](https://github.com/nhhthong/loop/actions/workflows/ci.yml/badge.svg)](https://github.com/nhhthong/loop/actions/workflows/ci.yml)
-[![License: MIT](https://img.shields.io/badge/License-MIT-c9a86a.svg)](LICENSE)
+- 📸 **Photoreal dread:** first person horror powered by Three.js and WebGL, with lighting and detail that make every doorway feel like a bad decision.
+- 🇮🇳 **An Indian late night mood:** India Edition presentation with en-IN language settings and a welcome inspired by silent corridors after midnight, flickering tube lights, and that one sound from the next room.
+- 🖥️ **Made for PC:** keyboard and mouse, headphones on, lights off. This is how the loop wants you.
+- 🔁 **The loop is the monster:** familiar spaces become threats, memory becomes a tool, and confidence becomes the first thing you lose.
+- 🎧 **Atmosphere first:** slow tension, sharp detail and the kind of quiet that makes your own breathing sound suspicious.
+- 🔥 **Instant browser horror:** click play, step inside, and try to be braver than the person you were one minute ago.
 
-### [▶ Play](https://nhhthong.github.io/loop/)
+## ▶️ PLAY NOW
 
-<img src="docs/screenshots/entrance-hall.jpg" alt="Entrance hall" width="820">
+**[Play Puffie Loop Horror: India Edition](https://puffie-loop-horror.vercel.app)**
 
-</div>
+Best on a PC with headphones.
 
-## About
+![Entrance hall](docs/screenshots/entrance-hall.jpg)
 
-You wake up in a wet basement corridor. A door leads into an empty house: dim lamps, a creaking ceiling fan,
-doors that will not open. No dialogue, no jump scares, only light, sound and space.
+## 🌑 ENTER CAREFULLY
 
-| | |
-|:---:|:---:|
-| <img src="docs/screenshots/wake-up.jpg" width="400"> | <img src="docs/screenshots/corner.jpg" width="400"> |
-| <img src="docs/screenshots/front-doors.jpg" width="400"> | <img src="docs/screenshots/east-hall.jpg" width="400"> |
+Some games chase you. This one waits. It lets you walk, look, listen and doubt. Every return asks the same cruel question: did the corridor change, or did you?
 
-## Features
+## ✨ PUFFIE POLISH
 
-- Photoreal WebGL: PBR, wet surfaces, reflection probes, ambient occlusion, bloom.
-- Wake-up intro with a photoscanned hand rigged at runtime.
-- Rapier physics movement, positional audio, crawling cockroaches.
-- Graphics presets: Low / Medium / High.
-- Desktop and mobile (touch controls, landscape).
+- Bold Puffie edition branding and a clear play link.
+- India Edition welcome badge in the experience.
+- Indian English page language and refreshed title and description.
+- Professional README, preserved license, and a fast Vercel home.
 
-## Controls
-
-| | Desktop | Mobile |
-|---|---|---|
-| Move | WASD | Left stick |
-| Look | Mouse | Drag |
-| Interact | E | E button |
-| Run / Crouch | Shift / C | — |
-| Pause | Esc | Pause button |
-
-## Run locally
+## 🛠️ RUN LOCALLY
 
 ```bash
 npm install
-npm run dev     # http://localhost:5173  (?q=low|medium|high)
-npm run build
+npm run dev
 ```
 
-Stack: TypeScript, three.js, Rapier, Vite, postprocessing, N8AO.
+## 📄 LICENSE
 
-## License
+MIT. See [LICENSE](LICENSE).
 
-Code: [MIT](LICENSE). Assets in `public/` keep their own licences (Sketchfab CC BY / CC0, Poly Haven CC0, Freesound CC0),
-listed in each `manifest.json` and on the in-game Credits screen.
+---
+
+<sub>Credit: nhhthong and contributors. Puffie edition presentation by Puffie.</sub>
