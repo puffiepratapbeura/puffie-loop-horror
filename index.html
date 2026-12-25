@@ -1,42 +1,43 @@
 <!doctype html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>LOOP</title>
-  <link rel="stylesheet" href="/src/ui/style.css" />
-</head>
-<body>
-  <canvas id="game"></canvas>
-  <div id="eyelids"><div class="lid top"></div><div class="lid bottom"></div></div>
-  <div id="hud">
-    <div id="crosshair"></div>
-    <div id="prompt"></div>
-    <div id="hint"></div>
-  </div>
-  <div id="menu">
-    <div id="menu-veil"></div>
-    <div id="menu-panel">
-      <h1>LOOP</h1>
-      <div id="loading"><div id="bar"><span></span></div><p id="loadtext">Loading…</p></div>
-      <nav id="menu-items">
-        <button id="start" class="item" disabled>Start</button>
-        <div id="quality" class="item row"><span>Graphics</span><button data-q="low">Low</button><button data-q="medium">Medium</button><button data-q="high">High</button></div>
-        <a id="credits-link" class="item" href="#">Credits</a>
-      </nav>
+<html lang="en-IN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Puffie Loop Horror: India Edition</title>
+    <meta name="description" content="Puffie Loop Horror: India Edition. A photoreal first person horror experience for PC browsers. Enter carefully, listen closely, and trust nothing familiar." />
+    <link rel="stylesheet" href="/src/ui/style.css" />
+  </head>
+  <body>
+    <canvas id="game"></canvas>
+    <div id="eyelids"><div class="lid top"></div><div class="lid bottom"></div></div>
+    <div id="hud">
+      <div id="crosshair"></div>
+      <div id="prompt"></div>
+      <div id="hint"></div>
     </div>
-    <p class="tip">Headphones recommended<br><span class="desk">WASD move · Mouse look · E interact · Shift run · C crouch</span><span class="mob">Left stick move · Drag to look · E interact</span></p>
-  </div>
-  <div id="examine" class="hidden">
-    <div id="examine-bg"></div>
-    <canvas id="examine-canvas"></canvas>
-    <div id="examine-title">Flashlight</div>
-    <button id="examine-close" aria-label="Close">&#10005;</button>
-    <div id="examine-hint"><span class="desk">Drag to rotate &nbsp;·&nbsp; Close [X]</span><span class="mob">Drag to rotate</span></div>
-  </div>
-  <div id="pause" class="hidden"><p><span class="desk">Paused — click to resume</span><span class="mob">Paused — tap to resume</span></p></div>
-  <div id="rotate"><p>Rotate your device</p></div>
-  <div id="credits" class="hidden"></div>
-  <script type="module" src="/src/main.ts"></script>
-</body>
+    <div id="loading">
+      <div class="loading-inner">
+        <div class="loading-title">PUFFIE LOOP</div>
+        <div class="loading-bar"><div id="loading-fill"></div></div>
+        <div id="loading-text">Loading</div>
+      </div>
+    </div>
+    <div id="title" class="hidden">
+      <div class="title-inner">
+        <h1 style="font-size:clamp(30px,6vw,72px);letter-spacing:.08em">PUFFIE LOOP HORROR</h1>
+        <p class="subtitle">🇮🇳 India Edition · Silent corridors after midnight</p>
+        <button id="start">Click to begin</button>
+        <p class="controls">WASD move · mouse look · Shift run · E interact · F flashlight</p>
+        <p class="note">Headphones recommended. Best on a PC.</p>
+      </div>
+    </div>
+    <div id="pause" class="hidden">
+      <div class="pause-inner">
+        <p>Paused</p>
+        <p class="note">Click to continue. Press Esc to release the mouse.</p>
+      </div>
+    </div>
+    <div aria-label="Puffie India Edition" style="position:fixed;right:12px;bottom:12px;z-index:9999;pointer-events:none;background:rgba(10,8,8,.82);color:#f5e9e2;border:1px solid rgba(248,113,113,.65);border-radius:999px;padding:7px 12px;font:700 12px system-ui,sans-serif">🇮🇳 Puffie India Edition</div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
 </html>
