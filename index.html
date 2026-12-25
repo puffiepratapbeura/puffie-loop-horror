@@ -2,7 +2,7 @@
 <html lang="en-IN">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
     <title>Puffie Loop Horror: India Edition</title>
     <meta name="description" content="Puffie Loop Horror: India Edition. A photoreal first person horror experience for PC browsers. Enter carefully, listen closely, and trust nothing familiar." />
     <link rel="stylesheet" href="/src/ui/style.css" />
@@ -15,28 +15,33 @@
       <div id="prompt"></div>
       <div id="hint"></div>
     </div>
-    <div id="loading">
-      <div class="loading-inner">
-        <div class="loading-title">PUFFIE LOOP</div>
-        <div class="loading-bar"><div id="loading-fill"></div></div>
-        <div id="loading-text">Loading</div>
+    <div id="menu">
+      <div id="menu-veil"></div>
+      <div id="menu-panel">
+        <h1 style="font-size:clamp(44px,9vw,104px)">PUFFIE LOOP</h1>
+        <div style="margin:-6px 0 18px;color:#d8c9b8;font-size:15px;letter-spacing:.14em;text-transform:uppercase">🇮🇳 Horror: India Edition</div>
+        <div id="loading">
+          <div id="bar"><span></span></div>
+          <div id="loadtext">Loading</div>
+        </div>
+        <div id="menu-items" class="hidden">
+          <button id="start" class="item">Enter</button>
+          <div class="item row" id="quality">
+            <span>Quality</span>
+            <div class="seg">
+              <button data-q="low">Low</button>
+              <button data-q="med" class="on">Medium</button>
+              <button data-q="high">High</button>
+            </div>
+          </div>
+          <a id="credits-link" class="item">Credits</a>
+        </div>
+        <div class="tip">Headphones recommended. Best on a PC. Silent corridors after midnight.</div>
       </div>
     </div>
-    <div id="title" class="hidden">
-      <div class="title-inner">
-        <h1 style="font-size:clamp(30px,6vw,72px);letter-spacing:.08em">PUFFIE LOOP HORROR</h1>
-        <p class="subtitle">🇮🇳 India Edition · Silent corridors after midnight</p>
-        <button id="start">Click to begin</button>
-        <p class="controls">WASD move · mouse look · Shift run · E interact · F flashlight</p>
-        <p class="note">Headphones recommended. Best on a PC.</p>
-      </div>
-    </div>
-    <div id="pause" class="hidden">
-      <div class="pause-inner">
-        <p>Paused</p>
-        <p class="note">Click to continue. Press Esc to release the mouse.</p>
-      </div>
-    </div>
+    <div id="pause" class="hidden">Paused: click to continue</div>
+    <div id="credits" class="hidden"></div>
+    <div id="rotate" class="hidden">Turn your device sideways</div>
     <div aria-label="Puffie India Edition" style="position:fixed;right:12px;bottom:12px;z-index:9999;pointer-events:none;background:rgba(10,8,8,.82);color:#f5e9e2;border:1px solid rgba(248,113,113,.65);border-radius:999px;padding:7px 12px;font:700 12px system-ui,sans-serif">🇮🇳 Puffie India Edition</div>
     <script type="module" src="/src/main.ts"></script>
   </body>
